@@ -1,0 +1,5 @@
+.DS_Store
+*.test
+coverage.out
+/site
+/docs/index.md
